@@ -31,14 +31,10 @@ A comprehensive telemedicine platform designed for private clinics.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=neshviinesh&show_icons=true&theme=radium&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/www.linkedin.com/in/viinesh-kerisnan-144935293">
+  <a href="https://linkedin.com/in/www.linkedin.com/in/viinesh-kerisnan-144935293/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:neshviinesh@student.usm.my">
+  <a href="mailto:neshviinesh@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
