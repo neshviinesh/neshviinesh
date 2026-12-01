@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm Viinesh</h1>
+<h1 align="center">Hi There 👋, I'm Viinesh</h1>
 <h3 align="center">Software Engineering Graduate | QA & Test Automation Engineer | Full-Stack Developer</h3>
 
 <p align="center">
